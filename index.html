@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Advancing Native Missions — Equipping Native Missionaries to Reach Every Nation</title>
+<meta name="description" content="Advancing Native Missions partners with 240+ native ministries in 100+ countries, equipping local missionaries to reach the unreached with the Gospel. Give, pray, and send today." />
+<meta name="keywords" content="native missions, Christian missions, unreached people groups, missionary support, nonprofit, donate, Gospel, ANM, Advancing Native Missions" />
+<meta name="author" content="Advancing Native Missions" />
+<link rel="canonical" href="https://advancingnativemissions.com/" />
+
+<!-- Favicon (deployed on Vercel) -->
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/icon-32.png" />
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon/icon-192.png" />
+<link rel="icon" type="image/png" sizes="512x512" href="assets/favicon/icon-512.png" />
+<link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png" />
+<meta name="theme-color" content="#CC0E33" />
+
+<!-- Open Graph / Social -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Advancing Native Missions — Reaching Every Nation with the Gospel" />
+<meta property="og:description" content="We equip native missionaries already living among the unreached. 240+ ministries. 100+ countries. One mission." />
+<meta property="og:image" content="assets/images/hero-1.jpg" />
+<meta property="og:url" content="https://advancingnativemissions.com/" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Advancing Native Missions" />
+<meta name="twitter:description" content="Equipping native missionaries to reach every nation with the Gospel." />
+<meta name="twitter:image" content="assets/images/hero-1.jpg" />
+
+<!-- Structured data for search visibility -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NGO",
+  "name": "Advancing Native Missions",
+  "alternateName": "ANM",
+  "url": "https://advancingnativemissions.com/",
+  "logo": "https://advancingnativemissions.com/wp-content/themes/anm/images/sticky-nav-color-logo.svg",
+  "description": "A nonprofit that partners with and equips native missionaries in over 100 countries to reach unreached people groups with the Gospel.",
+  "foundingDate": "1992",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "PO Box 29",
+    "addressLocality": "Afton",
+    "addressRegion": "VA",
+    "postalCode": "22920",
+    "addressCountry": "US"
+  },
+  "telephone": "+1-540-456-7111",
+  "sameAs": [
+    "https://www.facebook.com/advancingnativemissions",
+    "https://www.instagram.com/advancingnativemissions"
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<style>
+  :root {
+    --crimson: #CC0E33;
+    --crimson-dark: #A50A28;
+    --coral: #F47E58;
+    --gold: #F0C35F;
+    --plum: #662D4E;
+    --ink: #1A1416;
+    --cream: #FBF7F2;
+    --cream-2: #F4ECE2;
+    --white: #ffffff;
+    --muted: #6B5E5A;
+    --line: rgba(26, 20, 22, 0.10);
+    --shadow-sm: 0 2px 10px rgba(26,20,22,.06);
+    --shadow-md: 0 18px 50px -20px rgba(26,20,22,.30);
+    --shadow-lg: 0 40px 90px -30px rgba(102,45,78,.45);
+    --r: 18px;
+    --r-lg: 28px;
+    --max: 1200px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--cream);
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4 { font-family: 'Fraunces', Georgia, serif; line-height: 1.08; font-weight: 600; letter-spacing: -0.015em; }
+  a { color: inherit; text-decoration: none; }
+  img { max-width: 100%; display: block; }
+  .wrap { width: min(var(--max), 92vw); margin-inline: auto; }
+  .eyebrow {
+    font-family: 'Inter', sans-serif; font-weight: 600; font-size: .78rem;
+    letter-spacing: .18em; text-transform: uppercase; color: var(--crimson);
+    display: inline-flex; align-items: center; gap: .6rem;
+  }
+  .eyebrow::before { content: ""; width: 26px; height: 2px; background: var(--coral); display: inline-block; }
+  .eyebrow.center { justify-content: center; }
+  .eyebrow.light { color: var(--gold); }
+  .eyebrow.light::before { background: var(--gold); }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex; align-items: center; gap: .55rem;
+    font-weight: 600; font-size: .98rem; padding: .85rem 1.6rem; border-radius: 999px;
+    border: 1.5px solid transparent; cursor: pointer; transition: all .25s ease;
+    line-height: 1; white-space: nowrap;
+  }
+  .btn-primary { background: var(--crimson); color: #fff; box-shadow: 0 12px 26px -10px rgba(204,14,51,.6); }
+  .btn-primary:hover { background: var(--crimson-dark); transform: translateY(-2px); box-shadow: 0 18px 34px -10px rgba(204,14,51,.7); }
+  .btn-ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+  .btn-ghost:hover { border-color: var(--crimson); color: var(--crimson); }
+  /* On the transparent hero nav, keep the ghost button legible */
+  header.nav:not(.solid) .btn-ghost { color: #fff; border-color: rgba(255,255,255,.4); }
+  header.nav:not(.solid) .btn-ghost:hover { color: #fff; border-color: #fff; background: rgba(255,255,255,.12); }
+  .btn-light { background: #fff; color: var(--crimson); }
+  .btn-light:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .btn-outline-light { background: transparent; color: #fff; border-color: rgba(255,255,255,.4); }
+  .btn-outline-light:hover { background: rgba(255,255,255,.12); }
+  .btn .arr { transition: transform .25s ease; }
+  .btn:hover .arr { transform: translateX(3px); }
+
+  /* Nav */
+  header.nav {
+    position: fixed; inset: 0 0 auto 0; z-index: 100;
+    transition: background .3s ease, box-shadow .3s ease, padding .3s ease;
+    padding: 1.1rem 0;
+  }
+  header.nav.solid { background: rgba(251,247,242,.88); backdrop-filter: blur(14px); box-shadow: var(--shadow-sm); padding: .65rem 0; }
+  .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
+  .nav-logo img { height: 38px; }
+  .nav-logo .white { display: block; }
+  .nav-logo .color { display: none; }
+  header.nav.solid .nav-logo .white { display: none; }
+  header.nav.solid .nav-logo .color { display: block; }
+  .nav-links { display: flex; align-items: center; gap: 1.9rem; }
+  .nav-links a.link {
+    font-weight: 500; font-size: .94rem; color: #fff; position: relative; transition: color .2s;
+  }
+  header.nav.solid .nav-links a.link { color: var(--ink); }
+  .nav-links a.link::after {
+    content: ""; position: absolute; left: 0; bottom: -6px; height: 2px; width: 0; background: var(--coral); transition: width .25s ease;
+  }
+  .nav-links a.link:hover::after { width: 100%; }
+  .nav-cta { display: flex; align-items: center; gap: .8rem; }
+  .nav-toggle { display: none; background: none; border: 0; cursor: pointer; flex-direction: column; gap: 5px; padding: 8px; }
+  .nav-toggle span { width: 24px; height: 2px; background: #fff; border-radius: 2px; transition: .3s; }
+  header.nav.solid .nav-toggle span { background: var(--ink); }
+
+  /* Hero */
+  .hero { position: relative; min-height: 100vh; display: flex; align-items: center; color: #fff; padding: 8rem 0 4rem; overflow: hidden; }
+  .hero-video {
+    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+    z-index: -3; background: var(--plum);
+  }
+  .hero::before {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(105deg, rgba(102,45,78,.92) 0%, rgba(165,10,40,.80) 42%, rgba(26,20,22,.55) 100%);
+    z-index: -2;
+  }
+  .hero::after {
+    content: ""; position: absolute; inset: auto 0 0 0; height: 38%;
+    background: linear-gradient(to top, var(--cream), transparent); z-index: -1;
+  }
+  .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 3rem; align-items: center; }
+  .hero h1 { font-size: clamp(2.6rem, 5.6vw, 4.4rem); font-weight: 600; }
+  .hero h1 em { font-style: italic; color: var(--gold); }
+  .hero p.lede { font-size: clamp(1.05rem, 1.5vw, 1.25rem); max-width: 34ch; margin: 1.6rem 0 2.2rem; color: rgba(255,255,255,.92); }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
+  .hero-pills { display: flex; gap: 1.6rem; margin-top: 2.6rem; flex-wrap: wrap; }
+  .hero-pill { display: flex; flex-direction: column; }
+  .hero-pill b { font-family: 'Fraunces', serif; font-size: 1.9rem; font-weight: 600; line-height: 1; }
+  .hero-pill span { font-size: .82rem; letter-spacing: .04em; color: rgba(255,255,255,.78); margin-top: .3rem; }
+  .hero-card {
+    background: rgba(255,255,255,.1); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,.18);
+    border-radius: var(--r-lg); padding: 1.8rem; box-shadow: var(--shadow-lg);
+  }
+  .hero-card .tag { display: inline-flex; align-items: center; gap: .4rem; font-size: .72rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); }
+  .hero-card h3 { font-size: 1.45rem; margin: .6rem 0 .5rem; }
+  .hero-card p { font-size: .92rem; color: rgba(255,255,255,.85); margin-bottom: 1.1rem; }
+  .hero-card .progress { height: 8px; background: rgba(255,255,255,.2); border-radius: 99px; overflow: hidden; margin-bottom: .6rem; }
+  .hero-card .progress i { display: block; height: 100%; width: 68%; background: linear-gradient(90deg, var(--gold), var(--coral)); border-radius: 99px; }
+  .hero-card .meta { display: flex; justify-content: space-between; font-size: .8rem; color: rgba(255,255,255,.8); margin-bottom: 1.2rem; }
+  .hero-card .meta b { color: #fff; }
+  .scroll-hint { position: absolute; bottom: 1.6rem; left: 50%; transform: translateX(-50%); font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: rgba(255,255,255,.7); display: flex; flex-direction: column; align-items: center; gap: .5rem; }
+  .scroll-hint i { width: 1px; height: 34px; background: rgba(255,255,255,.5); animation: scrolly 1.8s ease-in-out infinite; }
+  @keyframes scrolly { 0%,100%{ transform: scaleY(.3); transform-origin: top; opacity:.4 } 50%{ transform: scaleY(1); opacity:1 } }
+
+  /* Section scaffolding */
+  section { position: relative; }
+  .pad { padding: 6.5rem 0; }
+  .pad-sm { padding: 4.5rem 0; }
+  .sec-head { max-width: 640px; margin-bottom: 3rem; }
+  .sec-head.center { margin-inline: auto; text-align: center; }
+  .sec-head h2 { font-size: clamp(2rem, 3.6vw, 2.9rem); margin: 1rem 0 .9rem; }
+  .sec-head p { color: var(--muted); font-size: 1.06rem; }
+
+  /* Cinematic dark sections: photo texture under a brand-color overlay */
+  .media { position: relative; overflow: hidden; isolation: isolate; }
+  .media > .wrap { position: relative; z-index: 2; }
+  .media::before { content:""; position:absolute; inset:0; z-index:0; background-image: var(--img); background-size: cover; background-position: center; opacity: var(--tex, .22); }
+  .media::after  { content:""; position:absolute; inset:0; z-index:1; background: var(--ov, rgba(26,20,22,.88)); }
+  .dark { color: #fff; }
+  .dark .sec-head h2 { color: #fff; }
+  .dark .sec-head p { color: rgba(255,255,255,.82); }
+  .dark .eyebrow { color: var(--gold); }
+  .dark .eyebrow::before { background: var(--gold); }
+
+  /* Trust / accreditation section */
+  .trust { background: var(--white); text-align: center; }
+  .trust h2 { font-size: clamp(1.7rem, 2.8vw, 2.3rem); margin: 1rem 0 .7rem; }
+  .trust .sub { color: var(--muted); max-width: 56ch; margin: 0 auto 3rem; font-size: 1.04rem; }
+  .trust-logos { display: flex; align-items: center; justify-content: center; gap: clamp(2rem, 5vw, 4rem); flex-wrap: wrap; }
+  .trust-logos img { height: 90px; width: auto; opacity: .92; filter: grayscale(.12); transition: .3s; }
+  .trust-logos img:hover { opacity: 1; filter: none; transform: translateY(-4px); }
+  @media (max-width: 560px) { .trust-logos img { height: 64px; } }
+
+  /* Problem */
+  .problem { --img: url('assets/images/faded.jpg'); --ov: linear-gradient(135deg, rgba(26,20,22,.9), rgba(58,19,32,.92)); }
+  .problem-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+  .big-stat { font-family: 'Fraunces', serif; font-size: clamp(4rem, 11vw, 8.5rem); font-weight: 600; line-height: .9; color: var(--gold); letter-spacing: -.03em; }
+  .big-stat small { display: block; font-size: 1.1rem; letter-spacing: .14em; text-transform: uppercase; color: var(--coral); margin-top: .8rem; font-family:'Inter',sans-serif; font-weight:600; }
+  .problem h2 { font-size: clamp(1.9rem, 3.2vw, 2.6rem); margin-bottom: 1.1rem; color: #fff; }
+  .problem p { color: rgba(255,255,255,.82); margin-bottom: 1rem; font-size: 1.05rem; }
+  .problem .accent { color: #fff; font-weight: 600; }
+  .problem .btn-ghost { color: #fff; border-color: rgba(255,255,255,.4); }
+  .problem .btn-ghost:hover { border-color: #fff; background: rgba(255,255,255,.1); }
+
+  /* How it works */
+  .how { --img: url('assets/images/where-we-reach.jpg'); --ov: linear-gradient(135deg, rgba(165,10,40,.86), rgba(26,20,22,.92)); }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .step {
+    background: var(--cream); border: 1px solid var(--line); border-radius: var(--r-lg);
+    padding: 2.2rem 1.8rem; position: relative; transition: transform .35s ease, box-shadow .35s ease;
+    overflow: hidden; color: var(--ink);
+  }
+  .step:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+  .step .num { font-family:'Fraunces',serif; font-size: 3.6rem; font-weight: 600; color: var(--cream-2); position: absolute; top: .4rem; right: 1.2rem; line-height: 1; }
+  .step img { width: 64px; height: 64px; margin-bottom: 1.2rem; }
+  .step h3 { font-size: 1.3rem; margin-bottom: .6rem; }
+  .step p { color: var(--muted); font-size: .98rem; }
+
+  /* Where we work */
+  .where { background: var(--plum); color: #fff; overflow: hidden; }
+  .where::before {
+    content:""; position:absolute; inset:0;
+    background: url('assets/images/map-bg.jpg') center / cover no-repeat; opacity: .14; mix-blend-mode: screen;
+  }
+  .where .wrap { position: relative; }
+  .where-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; align-items: center; }
+  .where h2 { font-size: clamp(2rem,3.6vw,2.9rem); margin: 1rem 0 1rem; }
+  .where p { color: rgba(255,255,255,.82); font-size: 1.06rem; margin-bottom: 1.6rem; }
+  .where-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem 2rem; margin-top: 2rem; }
+  .where-stat b { font-family:'Fraunces',serif; font-size: 2.4rem; font-weight: 600; color: var(--gold); display:block; line-height:1; }
+  .where-stat span { font-size: .9rem; color: rgba(255,255,255,.78); }
+  .where-photo { border-radius: var(--r-lg); overflow: hidden; box-shadow: var(--shadow-lg); position: relative; aspect-ratio: 4/5; }
+  .where-photo img { width: 100%; height: 100%; object-fit: cover; }
+  .where-photo .badge {
+    position: absolute; left: 1.2rem; bottom: 1.2rem; background: rgba(26,20,22,.7); backdrop-filter: blur(8px);
+    color: #fff; padding: .7rem 1.1rem; border-radius: 14px; font-size: .85rem; display: flex; align-items: center; gap: .6rem;
+  }
+  .where-photo .badge i { width: 8px; height: 8px; border-radius: 50%; background: var(--coral); box-shadow: 0 0 0 4px rgba(244,126,88,.3); }
+
+  /* Impact counters (video background) */
+  .impact { position: relative; overflow: hidden; isolation: isolate; }
+  .impact-video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0; background: var(--ink); }
+  .impact::after { content:""; position:absolute; inset:0; z-index:1; background: linear-gradient(135deg, rgba(26,20,22,.9), rgba(102,45,78,.86)); }
+  .impact > .wrap { position: relative; z-index: 2; }
+  .counters { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
+  .counter { background: rgba(255,255,255,.07); border-radius: var(--r-lg); padding: 2rem 1.6rem; text-align: center; border: 1px solid rgba(255,255,255,.16); backdrop-filter: blur(8px); }
+  .counter b { font-family:'Fraunces',serif; font-size: clamp(2.4rem,4vw,3.2rem); font-weight: 600; color: var(--gold); display:block; line-height:1; }
+  .counter span { font-size: .92rem; color: rgba(255,255,255,.8); margin-top: .6rem; display:block; }
+
+  /* Impact calculator — the efficiency feature */
+  .calc { background: linear-gradient(135deg, var(--ink) 0%, var(--plum) 100%); color: #fff; }
+  .calc-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 3.5rem; align-items: center; }
+  .calc h2 { font-size: clamp(2rem,3.6vw,2.9rem); margin: 1rem 0 1rem; }
+  .calc-grid > div:first-child p { color: rgba(255,255,255,.82); font-size: 1.06rem; }
+  .calc-panel { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); border-radius: var(--r-lg); padding: 2.4rem; box-shadow: var(--shadow-lg); }
+  .calc-amount { display: flex; align-items: baseline; gap: .3rem; justify-content: center; margin-bottom: .4rem; }
+  .calc-amount .cur { font-size: 1.6rem; color: var(--gold); font-weight: 600; }
+  .calc-amount #amount { font-family:'Fraunces',serif; font-size: 4.2rem; font-weight: 600; line-height: 1; }
+  .calc-sub { text-align:center; color: rgba(255,255,255,.7); font-size: .9rem; margin-bottom: 1.8rem; }
+  input[type=range] {
+    -webkit-appearance: none; appearance: none; width: 100%; height: 8px; border-radius: 99px;
+    background: rgba(255,255,255,.18); outline: none; margin: .6rem 0 1.4rem;
+  }
+  input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none; appearance: none; width: 28px; height: 28px; border-radius: 50%;
+    background: var(--gold); cursor: pointer; border: 4px solid #fff; box-shadow: 0 4px 12px rgba(0,0,0,.35); transition: transform .15s;
+  }
+  input[type=range]::-webkit-slider-thumb:hover { transform: scale(1.12); }
+  input[type=range]::-moz-range-thumb { width: 28px; height: 28px; border-radius: 50%; background: var(--gold); cursor: pointer; border: 4px solid #fff; }
+  .calc-presets { display: flex; gap: .6rem; justify-content: center; margin-bottom: 1.6rem; flex-wrap: wrap; }
+  .calc-presets button { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); color: #fff; border-radius: 99px; padding: .45rem 1rem; font-size: .85rem; cursor: pointer; font-weight: 600; transition: .2s; }
+  .calc-presets button:hover, .calc-presets button.active { background: var(--gold); color: var(--ink); border-color: var(--gold); }
+  .calc-impact { background: rgba(255,255,255,.06); border-radius: 16px; padding: 1.3rem 1.4rem; display: flex; align-items: center; gap: 1rem; margin-bottom: 1.6rem; min-height: 88px; }
+  .calc-impact .ico { width: 46px; height: 46px; border-radius: 12px; background: rgba(244,126,88,.18); display:grid; place-items:center; flex-shrink: 0; font-size: 1.4rem; }
+  .calc-impact p { margin: 0; font-size: 1rem; color: #fff; }
+  .calc-impact p b { color: var(--gold); }
+  .calc-note { font-size: .8rem; color: rgba(255,255,255,.6); text-align: center; margin-top: 1rem; }
+
+  /* Stories / testimonials */
+  .stories { --img: url('assets/images/team.jpg'); --ov: linear-gradient(135deg, rgba(58,19,32,.92), rgba(26,20,22,.93)); }
+  .story-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 1.5rem; }
+  .story-feature {
+    border-radius: var(--r-lg); overflow: hidden; position: relative; min-height: 420px; color: #fff;
+    display: flex; align-items: flex-end; box-shadow: var(--shadow-md);
+    background: var(--ink); isolation: isolate;
+  }
+  .story-feature img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+  .story-feature::after { content:""; position:absolute; inset:0; background: linear-gradient(to top, rgba(26,20,22,.92), rgba(26,20,22,.1) 62%); z-index:1; }
+  .story-feature .body { padding: 2.2rem; position: relative; z-index: 2; }
+  .story-feature .tag { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+  .story-feature h3 { font-size: 1.7rem; margin: .6rem 0 .6rem; }
+  .story-feature p { color: rgba(255,255,255,.85); font-size: .96rem; }
+  .quote-card {
+    background: var(--cream); border-radius: var(--r-lg); padding: 2.2rem; border: 1px solid var(--line);
+    display: flex; flex-direction: column; justify-content: center; color: var(--ink);
+  }
+  .quote-card .mark { font-family:'Fraunces',serif; font-size: 3.5rem; color: var(--coral); line-height: .6; height: 2rem; }
+  .quote-card blockquote { font-family:'Fraunces',serif; font-size: 1.35rem; font-weight: 500; line-height: 1.4; margin: .8rem 0 1.4rem; }
+  .quote-card .who { display: flex; align-items: center; gap: .9rem; }
+  .quote-card .who img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; }
+  .quote-card .who b { display: block; font-size: .95rem; }
+  .quote-card .who span { font-size: .82rem; color: var(--muted); }
+
+  /* Ways to give */
+  .give { --img: url('assets/images/how-it-works.jpg'); --ov: linear-gradient(135deg, rgba(102,45,78,.9), rgba(26,20,22,.93)); }
+  .give-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; }
+  .give-card { background:#fff; border:1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; transition: transform .35s, box-shadow .35s; display:flex; flex-direction:column; color: var(--ink); }
+  .give-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+  .give-card .ph { aspect-ratio: 16/10; overflow:hidden; }
+  .give-card .ph img { width:100%; height:100%; object-fit: cover; transition: transform .5s; }
+  .give-card:hover .ph img { transform: scale(1.06); }
+  .give-card .body { padding: 1.6rem; display:flex; flex-direction:column; gap:.6rem; flex:1; }
+  .give-card .price { color: var(--crimson); font-weight: 700; font-family:'Fraunces',serif; font-size: 1.3rem; }
+  .give-card h3 { font-size: 1.2rem; }
+  .give-card p { color: var(--muted); font-size: .92rem; flex:1; }
+  .give-card a.more { margin-top: .4rem; color: var(--crimson); font-weight: 600; font-size: .92rem; display:inline-flex; gap:.4rem; align-items:center; }
+
+  /* CTA banner */
+  .cta-banner { background: var(--crimson); color: #fff; text-align: center; }
+  .cta-banner h2 { font-size: clamp(2rem,4vw,3rem); max-width: 18ch; margin: 1rem auto 1rem; }
+  .cta-banner p { max-width: 50ch; margin: 0 auto 2rem; color: rgba(255,255,255,.9); font-size: 1.08rem; }
+  .cta-actions { display:flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+
+  /* Newsletter / prayer */
+  .signup { --img: url('assets/images/stats-bg.jpg'); --ov: linear-gradient(135deg, rgba(26,20,22,.92), rgba(42,26,30,.93)); }
+  .signup-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .signup-card { border-radius: var(--r-lg); padding: 2.4rem; border: 1px solid var(--line); }
+  .signup-card.pray { background: linear-gradient(135deg, var(--cream), var(--cream-2)); }
+  .signup-card.news { background: var(--ink); color: #fff; }
+  .signup-card h3 { font-size: 1.5rem; margin: .6rem 0; }
+  .signup-card.news h3 { color:#fff; }
+  .signup-card p { color: var(--muted); font-size: .96rem; margin-bottom: 1.4rem; }
+  .signup-card.news p { color: rgba(255,255,255,.78); }
+  .field { display: flex; gap: .6rem; flex-wrap: wrap; }
+  .field input { flex: 1; min-width: 180px; padding: .85rem 1.1rem; border-radius: 12px; border: 1px solid var(--line); font: inherit; font-size: .95rem; background:#fff; }
+  .signup-card.news .field input { border-color: rgba(255,255,255,.2); background: rgba(255,255,255,.08); color: #fff; }
+  .signup-card.news .field input::placeholder { color: rgba(255,255,255,.5); }
+
+  /* Footer */
+  footer { background: var(--ink); color: rgba(255,255,255,.7); padding: 4.5rem 0 2rem; }
+  .foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 2.5rem; padding-bottom: 3rem; border-bottom: 1px solid rgba(255,255,255,.1); }
+  .foot-brand img { height: 40px; margin-bottom: 1.1rem; }
+  .foot-brand p { font-size: .92rem; max-width: 32ch; margin-bottom: 1.2rem; }
+  .foot-social { display: flex; gap: .7rem; }
+  .foot-social a { width: 38px; height: 38px; border-radius: 50%; border: 1px solid rgba(255,255,255,.18); display:grid; place-items:center; transition:.25s; color:#fff; }
+  .foot-social a:hover { background: var(--crimson); border-color: var(--crimson); }
+  footer h4 { color: #fff; font-family:'Inter',sans-serif; font-size: .82rem; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 1.1rem; font-weight: 600; }
+  footer ul { list-style: none; display: flex; flex-direction: column; gap: .6rem; }
+  footer ul a { font-size: .93rem; transition: color .2s; }
+  footer ul a:hover { color: var(--coral); }
+  .foot-bottom { display:flex; justify-content: space-between; align-items:center; padding-top: 1.6rem; font-size: .82rem; flex-wrap: wrap; gap: 1rem; }
+  .foot-contact { font-size: .92rem; display:flex; flex-direction:column; gap:.4rem; }
+  .foot-contact a:hover { color: var(--coral); }
+
+  /* Reveal animation */
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s cubic-bezier(.2,.7,.3,1), transform .7s cubic-bezier(.2,.7,.3,1); }
+  .reveal.in { opacity: 1; transform: none; }
+
+  /* Mobile menu panel */
+  .mobile-menu { position: fixed; inset: 0; background: var(--plum); z-index: 99; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 1.6rem; transform: translateX(100%); transition: transform .35s ease; }
+  .mobile-menu.open { transform: none; }
+  .mobile-menu a { color: #fff; font-family:'Fraunces',serif; font-size: 1.8rem; }
+  .mobile-menu .close { position: absolute; top: 1.6rem; right: 1.6rem; background:none; border:0; color:#fff; font-size: 2rem; cursor: pointer; }
+
+  /* Responsive */
+  @media (max-width: 980px) {
+    .hero-grid, .problem-grid, .where-grid, .calc-grid, .story-grid, .signup-grid { grid-template-columns: 1fr; }
+    .steps, .give-grid { grid-template-columns: 1fr; }
+    .counters { grid-template-columns: 1fr 1fr; }
+    .foot-grid { grid-template-columns: 1fr 1fr; }
+    .nav-links, .nav-cta .btn-ghost { display: none; }
+    .nav-toggle { display: flex; }
+    .hero-card { margin-top: 1rem; }
+    .where-photo { aspect-ratio: 16/11; }
+    .pad { padding: 4.5rem 0; }
+  }
+  @media (max-width: 560px) {
+    .counters { grid-template-columns: 1fr; }
+    .foot-grid { grid-template-columns: 1fr; }
+    .trust-inner { justify-content: center; text-align:center; }
+    .hero-pills { gap: 1.2rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { .reveal { transition: none; opacity:1; transform:none; } html{ scroll-behavior:auto; } }
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="nav-logo" href="#top" aria-label="Advancing Native Missions home">
+      <img class="white" src="assets/logos/logo-white.svg" alt="Advancing Native Missions" />
+      <img class="color" src="assets/logos/logo-color.svg" alt="Advancing Native Missions" />
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="link" href="#story">Our Story</a>
+      <a class="link" href="#where">Where We Work</a>
+      <a class="link" href="#impact">Our Impact</a>
+      <a class="link" href="#give">Ways to Give</a>
+      <a class="link" href="#stories">Stories</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="tel:5404567111">540.456.7111</a>
+      <a class="btn btn-primary" href="#give">Donate <span class="arr">→</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="close" id="menuClose" aria-label="Close menu">×</button>
+  <a href="#story">Our Story</a>
+  <a href="#where">Where We Work</a>
+  <a href="#impact">Our Impact</a>
+  <a href="#give">Ways to Give</a>
+  <a href="#stories">Stories</a>
+  <a class="btn btn-light" href="#give">Donate →</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/videos/hero-poster.jpg">
+    <source src="assets/videos/hero.mp4" type="video/mp4" />
+  </video>
+  <div class="wrap hero-grid">
+    <div class="reveal in">
+      <span class="eyebrow light">Reaching every nation</span>
+      <h1>The Gospel travels <em>further</em> through those who already call it home.</h1>
+      <p class="lede">We equip native missionaries — believers already living among the unreached — so the Good News reaches the last 3 billion faster, deeper, and for less.</p>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="#give">Give Today <span class="arr">→</span></a>
+        <a class="btn btn-outline-light" href="#how">See How It Works</a>
+      </div>
+      <div class="hero-pills">
+        <div class="hero-pill"><b>240+</b><span>Partner ministries</span></div>
+        <div class="hero-pill"><b>100+</b><span>Countries reached</span></div>
+        <div class="hero-pill"><b>Since 1992</b><span>Faithfully serving</span></div>
+      </div>
+    </div>
+    <aside class="hero-card reveal in">
+      <span class="tag">● Active campaign</span>
+      <h3>500 Bibles for Africa</h3>
+      <p>Put the Word of God into the hands of new believers who have never owned a Bible of their own.</p>
+      <div class="progress"><i></i></div>
+      <div class="meta"><span><b>340</b> Bibles funded</span><span>68% of goal</span></div>
+      <a class="btn btn-primary" href="#give" style="width:100%; justify-content:center;">Fund a Bible — $8</a>
+    </aside>
+  </div>
+  <div class="scroll-hint"><span>Scroll</span><i></i></div>
+</section>
+
+<!-- ============ TRUST ============ -->
+<section class="trust pad-sm">
+  <div class="wrap">
+    <span class="eyebrow center">Accountability you can trust</span>
+    <h2>Independently accredited &amp; transparent</h2>
+    <p class="sub">Every gift is stewarded with integrity — verified by the most respected watchdogs in nonprofit and ministry accountability.</p>
+    <div class="trust-logos">
+      <img src="assets/badges/ecfa.png" alt="ECFA Accredited" />
+      <img src="assets/badges/charity-navigator.jpg" alt="Charity Navigator" />
+      <img src="assets/badges/candid-platinum.png" alt="Candid Platinum Transparency 2024" />
+      <img src="assets/badges/ministry-watch.webp" alt="Ministry Watch" />
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROBLEM ============ -->
+<section class="problem media dark pad" id="story">
+  <div class="wrap problem-grid">
+    <div class="reveal">
+      <div class="big-stat">3 Billion+<small>People still waiting to hear</small></div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">The need is urgent</span>
+      <h2>More than 3 billion people have yet to hear the Good News.</h2>
+      <p>They live in places where a foreign missionary may never be allowed — but where <span class="accent">native believers already live, speak the language, and understand the culture.</span></p>
+      <p>For three decades, Advancing Native Missions has walked alongside these local heroes of the faith. We don't replace them. We resource them — with Bibles, training, and the support to keep going where the need is greatest.</p>
+      <a class="btn btn-ghost" href="#how" style="margin-top:.6rem;">Our approach <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="how media dark pad" id="how">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow center">A smarter model for missions</span>
+      <h2>Local hands. Global reach. Lasting fruit.</h2>
+      <p>Supporting missionaries who are already there means every dollar goes further — no relocation costs, no language barriers, no years of cultural ramp-up.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <span class="num">1</span>
+        <img src="assets/icons/globe.svg" alt="" />
+        <h3>We find the frontlines</h3>
+        <p>We identify trusted native ministries already serving unreached people groups in the hardest-to-reach corners of the world.</p>
+      </div>
+      <div class="step reveal">
+        <span class="num">2</span>
+        <img src="assets/icons/expertise.svg" alt="" />
+        <h3>We equip the called</h3>
+        <p>Your gifts provide Bibles, bicycles, clean water, training, and monthly support — the practical tools that keep missionaries in the field.</p>
+      </div>
+      <div class="step reveal">
+        <span class="num">3</span>
+        <img src="assets/icons/cross.svg" alt="" />
+        <h3>The Gospel takes root</h3>
+        <p>Churches are planted, communities are transformed, and the movement multiplies — led entirely by local believers, for the long haul.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHERE WE WORK ============ -->
+<section class="where pad" id="where">
+  <div class="wrap where-grid">
+    <div class="reveal">
+      <span class="eyebrow light">Where we work</span>
+      <h2>From the Himalayas to the Horn of Africa.</h2>
+      <p>Our partners serve across Asia, Africa, Latin America, the Middle East, and Eastern Europe — often in places closed to traditional missionaries. These are the people moving the Gospel forward where it's needed most.</p>
+      <div class="where-stats">
+        <div class="where-stat"><b>240+</b><span>Native ministry partners</span></div>
+        <div class="where-stat"><b>100+</b><span>Countries served</span></div>
+        <div class="where-stat"><b>1,100</b><span>People groups reached</span></div>
+        <div class="where-stat"><b>61,000</b><span>Churches planted</span></div>
+      </div>
+    </div>
+    <div class="where-photo reveal">
+      <img src="assets/images/field-1.jpg" alt="Native missionaries serving their community" />
+      <div class="badge"><i></i> Live partners on 5 continents</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IMPACT COUNTERS ============ -->
+<section class="impact dark pad-sm" id="impact">
+  <video class="impact-video" autoplay muted loop playsinline preload="auto" poster="assets/videos/provision-poster.jpg">
+    <source src="assets/videos/provision.mp4" type="video/mp4" />
+  </video>
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow center">Three decades of faithfulness</span>
+      <h2>What partnership has built</h2>
+    </div>
+    <div class="counters">
+      <div class="counter reveal"><b data-count="240" data-suffix="+">0</b><span>Partner ministries</span></div>
+      <div class="counter reveal"><b data-count="100" data-suffix="+">0</b><span>Countries reached</span></div>
+      <div class="counter reveal"><b data-count="61000" data-suffix="">0</b><span>Churches planted</span></div>
+      <div class="counter reveal"><b data-count="32" data-suffix=" yrs">0</b><span>Of native partnership</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IMPACT CALCULATOR ============ -->
+<section class="calc pad" id="calc">
+  <div class="wrap calc-grid">
+    <div class="reveal">
+      <span class="eyebrow light">See your impact</span>
+      <h2>Move the slider. Watch what your gift does.</h2>
+      <p>Because we support missionaries who are already on the ground, a gift here goes remarkably far. Find the amount that's right for you and see exactly what it makes possible.</p>
+    </div>
+    <div class="calc-panel reveal">
+      <div class="calc-amount"><span class="cur">$</span><span id="amount">75</span></div>
+      <div class="calc-sub" id="freq">one-time gift</div>
+      <input type="range" id="slider" min="8" max="500" step="1" value="75" aria-label="Donation amount" />
+      <div class="calc-presets" id="presets">
+        <button data-v="8">$8</button>
+        <button data-v="25">$25</button>
+        <button data-v="75" class="active">$75</button>
+        <button data-v="150">$150</button>
+        <button data-v="500">$500</button>
+      </div>
+      <div class="calc-impact">
+        <div class="ico" id="impactIcon">📖</div>
+        <p id="impactText">Provides <b>9 Bibles</b> to new believers who have never owned one.</p>
+      </div>
+      <a class="btn btn-light" id="giveBtn" href="#give" style="width:100%; justify-content:center;">Give $75 Today →</a>
+      <p class="calc-note">Illustrative impact for this mockup. Accountability independently verified by ECFA &amp; Charity Navigator.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STORIES ============ -->
+<section class="stories media dark pad" id="stories">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow center">Stories from the field</span>
+      <h2>Real people. Real transformation.</h2>
+    </div>
+    <div class="story-grid">
+      <article class="story-feature reveal">
+        <img src="assets/images/impact-1.jpg" alt="A missionary's story from the field" />
+        <div class="body">
+          <span class="tag">Featured Story</span>
+          <h3>One bicycle, a hundred villages</h3>
+          <p>For a native evangelist in rural Asia, a simple bicycle turned a day's walk into an afternoon's ride — multiplying the villages he can reach with the Gospel each week.</p>
+        </div>
+      </article>
+      <aside class="quote-card reveal">
+        <div class="mark">"</div>
+        <blockquote>ANM doesn't parachute in. They strengthen the believers God has already placed in the hardest places — and the fruit lasts.</blockquote>
+        <div class="who">
+          <img src="assets/images/testimonial-ken.png" alt="" />
+          <div><b>Dr. Ken Elzinga</b><span>Longtime ANM partner</span></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WAYS TO GIVE ============ -->
+<section class="give media dark pad" id="give">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow center">Ways to give</span>
+      <h2>Choose how you'll advance the mission</h2>
+      <p>Every gift is tax-deductible and accountable. Pick a project below, sponsor a missionary, or give where it's needed most.</p>
+    </div>
+    <div class="give-grid">
+      <article class="give-card reveal">
+        <div class="ph"><img src="assets/images/gift-bicycle.jpg" alt="A bicycle for a native evangelist" /></div>
+        <div class="body">
+          <span class="price">$120</span>
+          <h3>A bicycle for an evangelist</h3>
+          <p>Help a native missionary reach four times as many villages with reliable transportation.</p>
+          <a class="more" href="#calc">Give now <span class="arr">→</span></a>
+        </div>
+      </article>
+      <article class="give-card reveal">
+        <div class="ph"><img src="assets/images/field-2.jpg" alt="Sponsor a native missionary" /></div>
+        <div class="body">
+          <span class="price">$50/mo</span>
+          <h3>Sponsor a missionary</h3>
+          <p>Provide steady monthly support that keeps a native missionary serving full-time on the frontlines.</p>
+          <a class="more" href="#calc">Become a sponsor <span class="arr">→</span></a>
+        </div>
+      </article>
+      <article class="give-card reveal">
+        <div class="ph"><img src="assets/images/field-3.jpg" alt="Bibles for new believers" /></div>
+        <div class="body">
+          <span class="price">$8</span>
+          <h3>A Bible in their language</h3>
+          <p>Give a new believer the Scriptures they've longed for — in the language of their heart.</p>
+          <a class="more" href="#calc">Fund a Bible <span class="arr">→</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BANNER ============ -->
+<section class="cta-banner pad">
+  <div class="wrap reveal">
+    <span class="eyebrow center light">Join the movement</span>
+    <h2>Your generosity sends someone who's already there.</h2>
+    <p>Give once, give monthly, or partner with a ministry — and help carry the Gospel to the people still waiting to hear it.</p>
+    <div class="cta-actions">
+      <a class="btn btn-light" href="#give">Donate Now <span class="arr">→</span></a>
+      <a class="btn btn-outline-light" href="#calc">Calculate My Impact</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER / PRAYER ============ -->
+<section class="signup media pad" id="connect">
+  <div class="wrap signup-grid">
+    <div class="signup-card pray reveal">
+      <span class="eyebrow">Pray with us</span>
+      <h3>Receive the monthly prayer guide</h3>
+      <p>Stand with native missionaries around the world. Get specific, Spirit-led prayer points delivered to your inbox each month.</p>
+      <form class="field" onsubmit="return false;">
+        <input type="email" placeholder="you@email.com" aria-label="Email for prayer guide" required />
+        <button class="btn btn-primary" type="submit">Send it to me</button>
+      </form>
+    </div>
+    <div class="signup-card news reveal">
+      <span class="eyebrow light">Stay connected</span>
+      <h3>Stories of impact, straight to your inbox</h3>
+      <p>Be the first to hear how God is moving through native missionaries — plus updates on urgent needs and new ways to give.</p>
+      <form class="field" onsubmit="return false;">
+        <input type="email" placeholder="you@email.com" aria-label="Email for newsletter" required />
+        <button class="btn btn-light" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="assets/logos/logo-white.svg" alt="Advancing Native Missions" />
+        <p>Equipping native missionaries to reach every nation with the Gospel since 1992. A 501(c)(3) nonprofit organization.</p>
+        <div class="foot-social">
+          <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.5 9.9v-7H8v-2.9h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12H17l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1C2.6 9.7 2.6 10.1 2.6 12s0 2.3.1 3.4c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-3.4s0-2.3-.1-3.4c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4-1.2-.1-1.6-.1-4.7-.1zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm0 8.1a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4zm6.3-8.3a1.1 1.1 0 1 1-2.3 0 1.1 1.1 0 0 1 2.3 0z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.5s-.2-1.6-.9-2.3c-.9-.9-1.8-.9-2.3-1C16.8 4 12 4 12 4h0s-4.8 0-7.8.2c-.5.1-1.4.1-2.3 1-.7.7-.9 2.3-.9 2.3S.6 9.4.6 11.3v1.4c0 1.9.2 3.8.2 3.8s.2 1.6.9 2.3c.9.9 2.1.9 2.6 1 1.9.2 7.7.2 7.7.2s4.8 0 7.8-.2c.5-.1 1.4-.1 2.3-1 .7-.7.9-2.3.9-2.3s.2-1.9.2-3.8v-1.4c0-1.9-.2-3.8-.2-3.8zM9.7 15.1V8.9l5.2 3.1-5.2 3.1z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#where">Where We Work</a></li>
+          <li><a href="#impact">Our Impact</a></li>
+          <li><a href="#stories">Field Stories</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get Involved</h4>
+        <ul>
+          <li><a href="#give">Donate</a></li>
+          <li><a href="#give">Sponsor a Missionary</a></li>
+          <li><a href="#connect">Prayer Guide</a></li>
+          <li><a href="#connect">Newsletter</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <div class="foot-contact">
+          <a href="https://maps.google.com/?q=PO+Box+29+Afton+VA+22920" target="_blank" rel="noopener">PO Box 29<br/>Afton, VA 22920</a>
+          <a href="tel:5404567111">540.456.7111</a>
+          <a href="mailto:info@advancingnativemissions.com">info@advancingnativemissions.com</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Advancing Native Missions. All rights reserved.</span>
+      <span>Concept redesign mockup · Privacy · Accessibility · Financial Accountability</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Sticky nav
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('solid', window.scrollY > 40);
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  // Mobile menu
+  const mm = document.getElementById('mobileMenu');
+  document.getElementById('navToggle').addEventListener('click', () => mm.classList.add('open'));
+  document.getElementById('menuClose').addEventListener('click', () => mm.classList.remove('open'));
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mm.classList.remove('open')));
+
+  // Reveal on scroll
+  const revealObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revealObs.unobserve(e.target); } });
+  }, { threshold: 0.14 });
+  document.querySelectorAll('.reveal:not(.in)').forEach(el => revealObs.observe(el));
+
+  // Animated counters
+  const fmt = n => n.toLocaleString('en-US');
+  const animateCount = (el) => {
+    const target = parseFloat(el.dataset.count);
+    const suffix = el.dataset.suffix || '';
+    const dur = 1500; const start = performance.now();
+    const tick = (now) => {
+      const p = Math.min((now - start) / dur, 1);
+      const eased = 1 - Math.pow(1 - p, 3);
+      const val = Math.round(target * eased);
+      el.textContent = fmt(val) + suffix;
+      if (p < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  };
+  const countObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { animateCount(e.target); countObs.unobserve(e.target); }
+    });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('.counter b[data-count]').forEach(el => countObs.observe(el));
+
+  // Impact calculator
+  const slider = document.getElementById('slider');
+  const amountEl = document.getElementById('amount');
+  const impactText = document.getElementById('impactText');
+  const impactIcon = document.getElementById('impactIcon');
+  const freqEl = document.getElementById('freq');
+  const giveBtn = document.getElementById('giveBtn');
+  const presets = document.getElementById('presets');
+
+  const impactFor = (v) => {
+    if (v >= 300) return { icon: '⛪', text: `Helps <b>train and equip a native church planter</b> to reach an unreached community.` };
+    if (v >= 120) return { icon: '🚲', text: `Provides <b>a bicycle</b> so an evangelist can reach 4× more villages.` };
+    if (v >= 50)  return { icon: '🤝', text: `Covers <b>a full month of support</b> for a native missionary on the frontlines.` };
+    if (v >= 24)  return { icon: '📚', text: `Equips a believer with <b>${Math.floor(v/8)} Bibles &amp; discipleship materials</b>.` };
+    return { icon: '📖', text: `Provides <b>${Math.max(1, Math.floor(v/8))} Bible${Math.floor(v/8) > 1 ? 's' : ''}</b> to a new believer who has never owned one.` };
+  };
+
+  const update = (v) => {
+    v = parseInt(v, 10);
+    amountEl.textContent = v;
+    const info = impactFor(v);
+    impactText.innerHTML = info.text;
+    impactIcon.textContent = info.icon;
+    giveBtn.textContent = `Give $${v} Today →`;
+    [...presets.children].forEach(b => b.classList.toggle('active', parseInt(b.dataset.v,10) === v));
+  };
+  slider.addEventListener('input', e => update(e.target.value));
+  presets.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    slider.value = b.dataset.v; update(b.dataset.v);
+  });
+  update(75);
+</script>
+</body>
+</html>

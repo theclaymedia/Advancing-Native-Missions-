@@ -1,0 +1,14 @@
+In this folder we will be making a redesigned website mockup for the company/organization "Advancing Native Missions".
+
+More info on this client:
+The organization is a nonprofit advocacy group representing approximately 240 ministries across 100 countries, focusing on raising prayer and financial resources for international Christian ministries, primarily through donations via their website, events, and word of mouth.
+They are based in the US but do not operate as a church; instead, they represent NGOs and Christian organizations internationally to US churches and individuals.
+They plan to participate in an event in Virginia and will travel to Annapolis to speak at a church, using these opportunities to promote their mission and gather support.
+Chelsea Smith proposed creating a website mockup to help modernize their online presence and improve search engine visibility, with a scheduled presentation on June 26th at 1 p.m.
+The organization indicated they currently lack a budget for website redesign services but are interested in exploring more efficient and effective technological solutions for their website.
+This is their current site: https://advancingnativemissions.com/
+
+Notes from me:
+- in all honesty their current site is really nice looking and very modern already, so we need to top it somehow and introduce more ways of making their mission more efficient and effective via their webpage.
+- when making this mockup, keep in mind I want it to have a favicon as well since I will be deploying it on vercel. 
+- pull any and all image and logo assets you may need from their site and place it for use in the assets folder organizing them by subfolders for more easy viewing.
